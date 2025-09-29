@@ -1,0 +1,149 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+/* Header */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: white;
+  z-index: 10;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.menu .active {
+  font-weight: bold;
+}
+
+.auth-buttons button {
+  margin-left: 10px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #4a8bff;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-outline {
+  background: white;
+  color: #4a8bff;
+  border: 2px solid #4a8bff;
+  padding: 10px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  height: 100vh;
+  margin-top: 80px; /* щоб контент не заходив під header */
+}
+
+.left {
+  flex: 1;
+  background: #ff5e78;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.left h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.right {
+  flex: 1;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration {
+  max-width: 80%;
+  height: auto;
+}
+
+/* Footer */
+.partners {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle svg {
+  width: 24px;
+  height: 24px;
+}
+
+.text-logo {
+  font-weight: bold;
+  font-size: 18px;
+}
